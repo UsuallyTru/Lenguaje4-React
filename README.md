@@ -1,12 +1,17 @@
-# React + Vite
+# Trabajo Práctico N°3 - Lenguaje IV
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto fue desarrollado con **React + Vite**.  
+Incluye el **TP2** (subir y mostrar imagen con File API) y el **TP3** (router con Home y Contacto, formulario con validaciones y confirmación de envío).
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Contenido
+- **Inicio (Home):** componente del TP2 → permite subir una imagen y mostrarla.
+- **Contacto:** formulario con campos:
+  - Nombre
+  - Dirección de correo
+  - Mensaje
 
-## Expanding the ESLint configuration
+  ✔️ Incluye validaciones (campos requeridos, formato de correo).  
+  ✔️ Simula/enlaza envío con ventana de confirmación (Formspree configurado).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
